@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Samosa House</title>
+
+    <link rel="stylesheet"
+          href="~/css/style.css"
+          asp-append-version="true" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <span>🥟</span> Samosa House
+        </div>
+
+        <nav class="navbar">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <a asp-controller="Home" asp-action="About">About</a>
+            <a asp-controller="Home" asp-action="Menu">Our Menu</a>
+            <a asp-controller="Home" asp-action="Contact">Contact</a>
+        </nav>
+
+        <div class="header-button">
+            <a asp-controller="Home" asp-action="Menu">
+                Order Now
+            </a>
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>🥟 Samosa House</h2>
+                <p>
+                    Bringing happiness with every crispy bite.
+                    Fresh, delicious and authentic Indian snacks.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="/Home/Menu">Our Menu</a>
+                <a href="/Home/About">About Us</a>
+                <a href="/Home/Contact">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>JP Nagar, Bangalore</p>
+                <p>Phone: +91-XXXXXXXXXX</p>
+                <p>Email: info@samosahouse.com</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Samosa House. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+﻿
+
+@model WebApplication8.Model.Customers
+<table>
+
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Skills</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>@Model.Name</td>
+            <td>@Model.Email</td>
+            <td>
+                @foreach (var skill in Model.Skills) 
+                {
+                    @skill  <text>  </text>
+                }
+            </td>
+        </tr>
+</table>
