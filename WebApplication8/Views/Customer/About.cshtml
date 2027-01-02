@@ -1,1 +1,28 @@
-﻿<h1>i am from  customer </h1>
+﻿@model WebApplication8.Model.SidBarModel
+<div class="page-container">
+
+    
+    
+    <!-- Sidebar -->
+    <aside class="sidebar-container">
+        @await Html.PartialAsync("_SideMenu",ViewData["model"])
+        
+       
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Your Hero Section -->
+        <section class="hero">
+            <h1>Fresh & Crispy Samosas!</h1>
+        </section>
+
+        <!-- Your Products Section -->
+        <section class="section">
+            <h2>Our Popular Samosas</h2>
+        </section>
+
+    </main>
+
+</div>

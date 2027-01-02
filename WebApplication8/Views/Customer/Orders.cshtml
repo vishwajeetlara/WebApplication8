@@ -1,0 +1,29 @@
+﻿<div >
+
+    <button id="LoadMyOrders">Load My Order</button>
+</div>
+
+
+<div id="orderContainer">
+
+    
+</div>
+
+
+<div>
+
+
+    <script>
+     document.addEventListener("DOMContentLoaded",function(){
+
+            document.getElementById("LoadMyOrders").addEventListener("click", async function(){
+
+                       var response= await fetch('/customer/LoadOrders');
+                    var data= await response.text();
+                    document.getElementById("orderContainer").innerHTML=data;
+                
+            });
+     });
+
+    </script>
+</div>

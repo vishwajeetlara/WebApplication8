@@ -25,6 +25,7 @@
             <a asp-controller="Home" asp-action="About">About</a>
             <a asp-controller="Home" asp-action="Menu">Our Menu</a>
             <a asp-controller="Home" asp-action="Contact">Contact</a>
+            @RenderSection("mySection", required: false)
         </nav>
 
         <div class="header-button">
@@ -59,6 +60,7 @@
                 <a href="/Home/Menu">Our Menu</a>
                 <a href="/Home/About">About Us</a>
                 <a href="/Home/Contact">Contact</a>
+               
             </div>
 
             <div>
